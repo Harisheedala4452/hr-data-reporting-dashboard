@@ -1,0 +1,16 @@
+employee_id,department,role,hire_date,salary,status,location
+E001,Engineering,Software Engineer,2022-03-14,95000,active,Lubbock
+E002,Engineering,DevOps Engineer,2021-07-01,105000,active,Lubbock
+E003,Engineering,QA Analyst,2023-01-09,72000,active,Remote
+E004,Engineering,Software Engineer,2020-11-16,88000,left,Lubbock
+E005,Human Resources,HR Specialist,2022-09-06,64000,active,Lubbock
+E006,Human Resources,Recruiter,2023-05-22,59000,active,Remote
+E007,Finance,Accountant,2019-04-15,78000,active,Lubbock
+E008,Finance,Financial Analyst,2021-10-04,82000,left,Remote
+E009,Operations,Operations Manager,2018-08-20,98000,active,Lubbock
+E010,Operations,Support Specialist,2024-02-05,54000,active,Lubbock
+E011,IT,Systems Administrator,2020-06-08,86000,active,Lubbock
+E012,IT,Help Desk Technician,2023-08-14,52000,active,Lubbock
+E013,IT,Network Engineer,2019-12-02,91000,left,Remote
+E014,Engineering,Data Analyst,2024-04-01,79000,active,Remote
+E015,Human Resources,HR Manager,2017-05-30,92000,active,Lubbock
